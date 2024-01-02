@@ -7,6 +7,15 @@ _**Anything that requires a stat level up to unlock is auto unlocked in Extreme 
 ### ‎
 ### ‎
 
+# Combo Fury
+**Combo Fury** will increase your damage output depending on how high your _Combo Count_ is. _This caps at 75 Combo Count._
+
+***
+
+### ‎
+### ‎
+### ‎
+
 # Combo/Combat Rank
 **Combo/Combat Rank** is a mechanic that grades how well you are doing in combat.
 
