@@ -85,7 +85,7 @@ When you use the same move repeatedly, it **stales** and deals **less damage**, 
 
   ### Unlocking Positive Energy Drive
 
-  To unlock Positive Energy Drive, upgrade your **Defense Stat** to _LV 50_.
+  To unlock Positive Energy Drive, upgrade your **Defense Stat** to _LV 25_.
 
   ### ‎
   ### ‎
@@ -105,7 +105,7 @@ When you use the same move repeatedly, it **stales** and deals **less damage**, 
 
   ### Unlocking Negative Energy Drive
 
-  To unlock Negative Energy Drive, upgrade your **Attack Stat** to _LV 50_.
+  To unlock Negative Energy Drive, upgrade your **Attack Stat** to _LV 25_.
 ***
 
 ### ‎
