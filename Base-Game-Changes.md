@@ -7,7 +7,7 @@
 
 * Switching difficulty to an easier one increases damage and defense slightly.
 
-* Speed and rings remain unchanged.
+* Phantom Rush is now a 1.8x multiplier instead of 1.2x.
 
 * Phantom Rush drains a little faster.
 
