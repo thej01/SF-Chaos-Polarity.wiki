@@ -64,7 +64,10 @@ _**Anything that requires a stat level up to unlock is auto unlocked in Extreme 
 
 # Move Staleness
 When you use the same move repeatedly, it **stales** and deals **less damage**, grants less **Combo/Combat Rank**, and grants less **Phantom Rush**.
-**Unstale** a move by not using it for a bit _or_ using a different move.
+
+**Unstale/Freshen** a move by not using it for a bit _or_ using a different move.
+
+* When using a fresh move, Phantom Rush meter will slow down a bit.
 
 ***
 
