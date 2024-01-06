@@ -63,7 +63,7 @@
 
 * Cross Slash's total shot amount has been reduced.
 
-* Cross Slash's rotation is now a 360 rotation in Open Zone.
+* Cross Slash doesn't make you teleport behind the enemy anymore.
 
 * An unused move called Stomp Barrage has had it's **damage**, **Phantom Rush increase**, and **Quick Cyloop Gague increase** greatly reduced.
 
