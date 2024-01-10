@@ -68,7 +68,7 @@ _HMM Codes_ can modify **Chaos Polarity's** **Properties** and **Localization** 
   ### ‎
 
   ## Step 1: PolarityAPI Library
-  You will need the **PolarityAPI** library in order to get started.
+  You will need the [**PolarityAPI**](https://github.com/thej01/SF-Chaos-Polarity/blob/main/wiki/PolarityAPI.txt) library in order to get started.
   Copy & Paste the library into your _HMM Code_ file.
 
   ### ‎
