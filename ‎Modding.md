@@ -47,7 +47,9 @@ _(ex: Combo/Combat Rank text)_
 
   Then to the **lang** folder.
 
-  ![lang_folder](https://github.com/thej01/SF-Chaos-Polarity/assets/152479044/9a4f9d5e-dab5-4d4a-b645-aa781b6effff)
+
+  ![lang_folder](https://github.com/thej01/SF-Chaos-Polarity/assets/152479044/f2212b2d-a3c7-4ead-9f3f-33a0f5d0b264)
+
 
   ...And there you go!
 
