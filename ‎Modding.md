@@ -70,7 +70,7 @@ _HMM Codes_ can modify **Chaos Polarity's** **Properties** and **Localization** 
   ### ‎
 
   ## Step 1: PolarityAPI Library
-  You will need the [**PolarityAPI**](https://github.com/thej01/SF-Chaos-Polarity/blob/main/wiki/PolarityAPI.txt) library in order to get started.
+  You will need the [**PolarityAPI**](https://github.com/thej01/SF-Chaos-Polarity/blob/main/Chaos%20Polarity/PolarityAPI.hmm) library in order to get started.
   Copy & Paste the library into your _HMM Code_ file.
 
   ### ‎
@@ -167,3 +167,33 @@ _HMM Codes_ can modify **Chaos Polarity's** **Properties** and **Localization** 
   ```
 
   If you need to, download the [**Localization**](https://github.com/thej01/SF-Chaos-Polarity/tree/main/wiki/Localization%20Template) template here, and the [**Properties**](https://github.com/thej01/SF-Chaos-Polarity/tree/main/wiki/Properties%20Template) template here.
+
+# Disabling text
+You can disable certain _Text Replacements_ with PolarityAPI.
+
+Here's an example patch:
+```
+Patch "Chaos Polarity Text Override" by "thej01"
+//
+    #lib "HMM"
+    #lib "Converse"
+    #lib "PolarityAPI"
+
+    // Get Chaos Polarity mod data using the ModID for Chaos Polarity
+    static HMM.Mod PolarityMod = HMM.GetModByID("thej01_ChaosPolarity");
+//
+{
+    // PolarityMod will be null if Chaos Polarity is not installed/enabled.
+    if (PolarityMod != null)
+    {
+        // Disable chaos polarity's text change for the SS2 transformation
+        PolarityAPI.TextData.SS2TransformationText.Disable();
+        
+        // Replace it with our own!
+        Converse.Redirect(PolarityAPI.TextData.SS2TransformationText.key, "This is some cool text!");
+    }
+}
+```
+This patch disables the text replace for the SS2 transformation tooltip, and changes the text to... "This is some cool text!"
+
+You can download this patch template [here!](https://github.com/thej01/SF-Chaos-Polarity/tree/main/wiki/Text%20Override%20Template)
